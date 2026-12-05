@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+.keras/
+models/*.keras
+outputs/*.png
+outputs/*.txt

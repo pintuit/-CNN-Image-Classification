@@ -1,0 +1,13 @@
+@echo off
+echo Installing project packages...
+python -m pip install -r requirements.txt
+echo.
+echo Training the CNN model...
+python -m src.train
+echo.
+echo Creating evaluation results...
+python -m src.evaluate
+echo.
+echo Starting the image classifier...
+python -m streamlit run app.py
+pause
